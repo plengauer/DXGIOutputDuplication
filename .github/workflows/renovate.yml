@@ -27,7 +27,7 @@ jobs:
             ${{ github.token }}
           only_job: true
       - id: broker
-        uses: plengauer/github-token-broker@dc6a7c95ca9b0508e71b780bd538a0eadedbf313
+        uses: plengauer/github-token-broker@dc6a7c95ca9b0508e71b780bd538a0eadedbf313 # v0.1.1
         with:
           url: ${{ vars.TOKEN_BROKER_URL }}
       - uses: renovatebot/github-action@cd01a7e29b5091242878d716318b19d554f7ee30 # v48.0.3
