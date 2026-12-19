@@ -26,7 +26,6 @@ jobs:
         with:
           secrets_to_redact: |-
             ${{ github.token }}
-            ${{ secrets.ACTIONS_GITHUB_TOKEN }}
           only_job: true
       - id: broker
         uses: plengauer/github-token-broker@9f6c6533753f03df2f7bff0bf3691088a147ec61 # main

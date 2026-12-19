@@ -22,3 +22,4 @@ jobs:
           OTEL_EXPORTER_OTLP_HEADERS: ${{ secrets.OTEL_EXPORTER_OTLP_HEADERS }}
     permissions:
       actions: read
+    container: ghcr.io/plengauer/opentelemetry-github-workflow-instrumentation-runner:c4b54d70bde4e9144ef7e08efdbe21eb4a72d5fc
