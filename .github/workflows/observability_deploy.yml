@@ -27,7 +27,7 @@ jobs:
             ${{ github.token }}
             ${{ secrets.OTEL_EXPORTER_OTLP_ENDPOINT }}
             ${{ secrets.OTEL_EXPORTER_OTLP_HEADERS }}
-          only_job: true
+          is_finally_job: true
       - id: broker
         uses: plengauer/github-token-broker@dc6a7c95ca9b0508e71b780bd538a0eadedbf313 # v0.1.1
         with:
