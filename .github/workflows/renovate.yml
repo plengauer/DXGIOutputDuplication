@@ -34,5 +34,6 @@ jobs:
         env:
           RENOVATE_REPOSITORIES: ${{ github.repository }}
           RENOVATE_ONBOARDING_CONFIG_FILE_NAME: .github/renovate.json
+          RENOVATE_IGNORE_PR_AUTHOR: 'true'
         with:
           token: ${{ steps.broker.outputs.token }}
